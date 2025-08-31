@@ -1,0 +1,7 @@
+# Wiki grupo 07
+
+Los elementos a trabajar son los siguientes:
+
+* [Objetivos de éxito](Objetivos-de-éxito)
+* [Diagrama de contexto](Diagrama-de-Contexto)
+* [Modelo de dominio](Modelo-de-dominio)
