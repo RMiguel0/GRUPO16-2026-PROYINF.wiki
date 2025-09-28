@@ -5,4 +5,4 @@ Los elementos a trabajar son los siguientes:
 * [Objetivos de éxito](Objetivos-de-éxito)
 * [Diagrama de contexto](Diagrama-de-Contexto)
 * [Modelo de dominio](Modelo-de-dominio)
-* [Diagramas de secuencias](Diagramasde-secuencias)
+* [Diagramas de secuencias](Diagramas-de-secuencias)
