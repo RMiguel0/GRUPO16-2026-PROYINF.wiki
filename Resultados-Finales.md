@@ -18,3 +18,6 @@ Durante el avance del semestre nos dimos cuenta que los objetivos planteados al 
 
 ## Puntos influyentes
 Lo que más perjudico el avance de los objetivos iniciales fueron el uso de herramientas o sistemas externos como por ejemplo, el uso de clave única o uso de sistemas como "Floid", los cuales solo pueden ser usadas por entidades públicas (Clave única) o eran sistemas de pago. Por lo que nos vimos limitados a hacer uso de repositorios OPEN SOURCE para llevar a cabo alguna de las funcionalidades establecidas en las HU.
+
+## Video avance final
+Se adjunta link a youtube con el video del avance hasta el momento: https://youtu.be/_XW_-PD3Tio
