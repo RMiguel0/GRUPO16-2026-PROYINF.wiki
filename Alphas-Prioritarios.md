@@ -23,9 +23,9 @@ El objetivo principal es consolidar la estructura humana del proyecto. Dado que 
 **Enfoque para la siguiente fase:**
 Necesitamos establecer cómo vamos a abordar y desarrollar las nuevas funcionalidades propuestas por el cliente. El objetivo principal es definir prácticas de investigación, evaluación e integración que sean realistas para nuestro contexto universitario, asegurando que las nuevas implementaciones sean compatibles con nuestra base actual sin sobrecomplicar nuestro flujo de trabajo.
 **Acciones Clave:**
-* **Investigación y Viabilidad Técnica: Analizar las APIs o herramientas necesarias para los nuevos requerimientos. Esto incluye evaluar la dificultad técnica de implementación, los costos asociados (buscando alternativas gratuitas o viables) y confirmar que sean compatibles con la tecnología que ya tenemos desarrollada.
-* **Definición de Normas Bancarias y Éticas (No negociables): Dado que es un proyecto de dominio bancario, debemos identificar qué restricciones no podemos ignorar.
-* **Cierre de Brechas Técnicas de forma Colaborativa: Como actualmente existe un desconocimiento sobre cómo implementar las nuevas APIs y funcionalidades, abordaremos este código nuevo apoyándonos como equipo. De esta forma, resolveremos los bloqueos técnicos en el momento y nos aseguraremos de que todos comprendan cómo funciona la nueva herramienta antes de integrarla por completo al sistema bancario.
+* **Investigación y Viabilidad Técnica:** Analizar las APIs o herramientas necesarias para los nuevos requerimientos. Esto incluye evaluar la dificultad técnica de implementación, los costos asociados (buscando alternativas gratuitas o viables) y confirmar que sean compatibles con la tecnología que ya tenemos desarrollada.
+* **Definición de Normas Bancarias y Éticas (No negociables):** Dado que es un proyecto de dominio bancario, debemos identificar qué restricciones no podemos ignorar.
+* **Cierre de Brechas Técnicas de forma Colaborativa:** Como actualmente existe un desconocimiento sobre cómo implementar las nuevas APIs y funcionalidades, abordaremos este código nuevo apoyándonos como equipo. De esta forma, resolveremos los bloqueos técnicos en el momento y nos aseguraremos de que todos comprendan cómo funciona la nueva herramienta antes de integrarla por completo al sistema bancario.
 
 ---
 
