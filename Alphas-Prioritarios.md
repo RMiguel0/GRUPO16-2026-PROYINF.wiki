@@ -12,7 +12,7 @@ El objetivo principal es consolidar la estructura humana del proyecto. Dado que 
 
 **Acciones Clave:**
 * **Definición de Matriz de Responsabilidades:** Mapear las fortalezas e intereses técnicas de cada integrante y asignar roles para cada requerimiento para evitar cuellos de botella y superposición de tareas.
-* **Clarificación de la Misión y Alcance:** Realizar una sesión de alineación (*Kick-off* de fase) para asegurar que todos los miembros comprendan los nuevos requerimientos y el impacto de los cambios arquitectónicos recientes.
+* **Clarificación de la Misión y Alcance:** Realizar una sesión de alineación para asegurar que todos los miembros comprendan los nuevos requerimientos y el impacto de los cambios arquitectónicos recientes.
 * **Establecimiento de Compromisos:** Definir formalmente la disponibilidad de horas, horarios de sincronización (reuniones semanales) y niveles de compromiso esperados por cada integrante.
 
 ---
