@@ -1,4 +1,4 @@
-# Wiki grupo 07
+# Wiki grupo 16
 
 Los elementos a trabajar son los siguientes:
 
