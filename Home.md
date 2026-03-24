@@ -8,4 +8,4 @@ Los elementos a trabajar son los siguientes:
 * [Diagramas de secuencias](Diagramas-de-secuencias)
 * [Servicios](Servicios)
 * [Resultados Finales](Resultados-Finales)
-* [Análisis Alphas] (Análisis Alphas)
+* [Análisis Alphas] (Análisis-Alphas)
