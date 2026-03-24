@@ -22,6 +22,7 @@ El objetivo principal es consolidar la estructura humana del proyecto. Dado que 
 
 **Enfoque para la siguiente fase:**
 Necesitamos establecer cómo vamos a abordar y desarrollar las nuevas funcionalidades propuestas por el cliente. El objetivo principal es definir prácticas de investigación, evaluación e integración que sean realistas para nuestro contexto universitario, asegurando que las nuevas implementaciones sean compatibles con nuestra base actual sin sobrecomplicar nuestro flujo de trabajo.
+
 **Acciones Clave:**
 * **Investigación y Viabilidad Técnica:** Analizar las APIs o herramientas necesarias para los nuevos requerimientos. Esto incluye evaluar la dificultad técnica de implementación, los costos asociados (buscando alternativas gratuitas o viables) y confirmar que sean compatibles con la tecnología que ya tenemos desarrollada.
 * **Definición de Normas Bancarias y Éticas (No negociables):** Dado que es un proyecto de dominio bancario, debemos identificar qué restricciones no podemos ignorar.
