@@ -2,8 +2,8 @@
 
 Este documento detalla el estado actual de los Alphas del núcleo de SEMAT para nuestro proyecto, justificando el nivel alcanzado en cada una de las dimensiones (Cliente, Solución y Esfuerzo).
 
-> **📌 Nota Aclaratoria: Asimetría de Madurez en los Alphas**
-> Al revisar este análisis, es importante notar una brecha significativa entre el nivel de madurez del producto (*Software System* e *Interesados*) y el de los procesos internos (*Team* y *Way of Working*). Esto responde a que el proyecto cuenta con una base de código funcional e iteraciones validadas heredadas de un ciclo de desarrollo anterior. Sin embargo, debido a una reciente reestructuración del equipo humano, sumado a la caducidad temporal de integraciones críticas, nos encontramos atravesando una fase de transición organizacional. Actualmente, el producto tangible va "por delante" de nuestra estructura de equipo, la cual está siendo reiniciada y adaptada metodológicamente para poder sostener, refactorizar y escalar esta base tecnológica frente a los nuevos requerimientos.
+> **📌 Nota Aclaratoria: Asimetría del avance en los Alphas**
+> Al revisar este análisis, es importante notar una brecha significativa entre el nivel de madurez del producto (*Software System* e *Interesados*) y el de los procesos internos (*Team* y *Way of Working*). Esto significa que el proyecto cuenta con una base de código funcional e iteraciones validadas heredadas de un ciclo de desarrollo anterior. Sin embargo, debido a una reciente reestructuración del equipo, sumado a la caducidad temporal de integraciones críticas, nos encontramos atravesando una fase de transición. Actualmente, el producto tangible va adelantado a nuestra estructura de equipo, la cual está siendo reiniciada y adaptada para poder sostener y escalar esta base tecnológica frente a los nuevos requerimientos.
 ---
 
 ## 👥 1. Stakeholders (Interesados)
