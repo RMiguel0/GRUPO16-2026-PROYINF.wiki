@@ -10,5 +10,5 @@ Los elementos a trabajar son los siguientes:
 * [Diagramas de secuencias (2025-2)](Diagramas-de-secuencias)
 * [Servicios (2025-2)](Servicios)
 * [Resultados Finales (2025-2)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/Resultados-Finales-(2025%E2%80%902))
-* [Análisis Alphas (2026-1)](Análisis-Alphas)
+* [Análisis Alphas (2026-1)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/An%C3%A1lisis-Alphas-(2026%E2%80%901))
 * [Alphas Prioritarios (2026-1)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/Alphas-Prioritarios-(2026%E2%80%901))
