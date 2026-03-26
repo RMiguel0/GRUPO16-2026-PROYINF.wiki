@@ -1,6 +1,4 @@
 # Wiki grupo 16
-Para acceder a los diferentes apartados seleccionar en el recuador de la derecha.
-
 
 Los elementos a trabajar son los siguientes:
 
