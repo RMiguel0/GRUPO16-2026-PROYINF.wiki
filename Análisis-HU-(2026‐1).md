@@ -9,6 +9,7 @@
 
 - *Comentario*: La tasa de interés es fija.
 
+
 # *ID*: HU 002
 
 - *HU*: Historial de simulaciones de créditos.
@@ -20,3 +21,16 @@
 
 
 - *Comentario*: La tasa de interés es fija.
+
+# *ID*: HU 003
+
+- *HU*: Rellenado simple y autocompletado de datos.
+
+-  *Estado Actual*: Parcial.
+
+-  *Evidencia*:
+<img width="603" height="319" alt="image" src="https://github.com/user-attachments/assets/47fb3df2-6ca5-4dcc-90b1-e18ae7ec563c" />
+<img width="668" height="306" alt="image" src="https://github.com/user-attachments/assets/638d825b-969e-463d-aeb2-0669c5bfdb59" />
+
+
+- *Comentario*: El código para completar está tarea esta presente en el producto pero las API's necesarias han vencido luego de los últimos 3 meses sin actividad, por otro lado, No está implementada la extracción de la fecha de nacimiento.
