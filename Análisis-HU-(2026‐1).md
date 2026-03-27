@@ -78,3 +78,5 @@
 
 
 - *Comentario*: Existe una posibiliadad que el correo con el código se envíe a la casilla de spam.
+
+**Finalmente si se quiere revisar las evidencias con más detalle mirar el [video](https://www.youtube.com/watch?v=_XW_-PD3Tio)**
