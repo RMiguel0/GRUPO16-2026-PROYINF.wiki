@@ -2,12 +2,15 @@
 
 Los elementos a trabajar son los siguientes:
 
+## Análisis y diseño de software
 * [Objetivos de éxito (2025-2)](Objetivos-de-éxito)
 * [Diagrama de contexto (2025-2)](Diagrama-de-Contexto)
 * [Modelo de dominio (2025-2)](Modelo-de-dominio)
 * [Diagramas de secuencias (2025-2)](Diagramas-de-secuencias)
 * [Servicios (2025-2)](Servicios)
 * [Resultados Finales (2025-2)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/Resultados-Finales-(2025%E2%80%902))
+
+## Ingeniería de software
 * [Análisis Alphas (2026-1)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/An%C3%A1lisis-Alphas-(2026%E2%80%901))
 * [Alphas Prioritarios (2026-1)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/Alphas-Prioritarios-(2026%E2%80%901))
 * [Análisis HU (2026-1)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/An%C3%A1lisis-HU-(2026%E2%80%901))
