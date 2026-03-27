@@ -55,7 +55,7 @@
 
 - *HU*: Comparación de tasas con la competencia.
 
--  *Estado Actual*: Incompleta.
+-  *Estado Actual*: Incompleto.
 
 -  *Evidencia*:
 <img width="1272" height="283" alt="image" src="https://github.com/user-attachments/assets/f04eeb4f-1e2c-4f5f-849b-6bf692c70bea" />
@@ -63,3 +63,18 @@
 
 
 - *Comentario*: La única comparación "disponible" es con el Banco BCI, dicha comparación en su momento podía presentar errores pero solía funcionar. Actualmente la API necesaria se encuentra vencida, por ende ya no hay acceso a la comparación.
+
+
+# *ID*: HU 006
+
+- *HU*: Verificación de identidad del solicitante.
+
+-  *Estado Actual*: Implementado.
+
+-  *Evidencia*:
+<img width="801" height="722" alt="image" src="https://github.com/user-attachments/assets/478f0fd4-b438-4706-b09e-5f62eaf237a8" />
+<img width="1463" height="629" alt="image" src="https://github.com/user-attachments/assets/afc91686-f59e-4590-a1eb-1460f1aa3ccb" />
+
+
+
+- *Comentario*: Existe una posibiliadad que el correo con el código se envíe a la casilla de spam.
