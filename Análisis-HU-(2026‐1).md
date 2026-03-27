@@ -22,6 +22,7 @@
 
 - *Comentario*: La tasa de interés es fija.
 
+
 # *ID*: HU 003
 
 - *HU*: Rellenado simple y autocompletado de datos.
@@ -36,7 +37,6 @@
 - *Comentario*: El código para completar está tarea esta presente en el producto pero las API's necesarias han vencido luego de los últimos 3 meses sin actividad, por otro lado, No está implementada la extracción de la fecha de nacimiento.
 
 
-
 # *ID*: HU 004
 
 - *HU*: Evaluación automática de scoring.
@@ -49,3 +49,17 @@
 
 
 - *Comentario*: El cálculo para el "scoring" está implementado y ocurre "tras el telón" pero, con los nuevos requerimientos nos encotramos con el desafío de actualizarlo.
+
+
+# *ID*: HU 005
+
+- *HU*: Comparación de tasas con la competencia.
+
+-  *Estado Actual*: Incompleta.
+
+-  *Evidencia*:
+<img width="1272" height="283" alt="image" src="https://github.com/user-attachments/assets/f04eeb4f-1e2c-4f5f-849b-6bf692c70bea" />
+
+
+
+- *Comentario*: La única comparación "disponible" es con el Banco BCI, dicha comparación en su momento podía presentar errores pero solía funcionar. Actualmente la API necesaria se encuentra vencida, por ende ya no hay acceso a la comparación.
