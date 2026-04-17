@@ -14,4 +14,4 @@ Los elementos a trabajar son los siguientes:
 * [Análisis Alphas (2026-1)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/An%C3%A1lisis-Alphas-(2026%E2%80%901))
 * [Alphas Prioritarios (2026-1)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/Alphas-Prioritarios-(2026%E2%80%901))
 * [Análisis HU (2026-1)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/An%C3%A1lisis-HU-(2026%E2%80%901))
-* [https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/Diagrama-de-Contexto-y-Modelo-de-Dominio-(2026%E2%80%901)]
+* [ Diagrama de contexto y Modelo de Dominio](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/Diagrama-de-Contexto-y-Modelo-de-Dominio-(2026%E2%80%901))
