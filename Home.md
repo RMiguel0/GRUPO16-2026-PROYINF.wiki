@@ -16,3 +16,4 @@ Los elementos a trabajar son los siguientes:
 * [Análisis HU (2026-1)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/An%C3%A1lisis-HU-(2026%E2%80%901))
 * [ Diagrama de contexto y Modelo de Dominio (2026-1)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/Diagrama-de-Contexto-y-Modelo-de-Dominio-(2026%E2%80%901))
 * [Tablero](https://tablero-digital.dcc.uchile.cl/board/148)
+* [Pruebas Unitarias](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/Pruebas-Unitarias-%E2%80%93-Hito-3)
