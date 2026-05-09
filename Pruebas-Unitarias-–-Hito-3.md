@@ -41,19 +41,16 @@ El endpoint recibe los datos del solicitante y calcula:
 | **Resultado** | ✅ OK |
 
 ### Flujo de ejecución
-
-Test runner (unittest)
-│
-▼
-setUpClass() → prepara payload base (identificación, ingreso, monto bajo)
-│
-├─► test_caso1 → POST /api/applications {dataConsent: true}
-│       └─► assert status == 201
-│       └─► assert decision == "pre-approved"
-│
-└─► test_caso2 → POST /api/applications {dataConsent: false}
-└─► assert status == 201
-└─► assert decision == "referred"
+```mermaid
+flowchart TD
+    A[Test runner - unittest] --> B[setUpClass\nprepara payload base\nidentificación, ingreso, monto bajo]
+    B --> C[test_caso1\nPOST /api/applications\ndataConsent: true]
+    B --> D[test_caso2\nPOST /api/applications\ndataConsent: false]
+    C --> C1[assert status == 201]
+    C1 --> C2[assert decision == 'pre-approved']
+    D --> D1[assert status == 201]
+    D1 --> D2[assert decision == 'referred']
+```
 
 <img width="1467" height="297" alt="image" src="https://github.com/user-attachments/assets/65f3556c-fcd7-463b-96d4-949753321f08" />
 
@@ -88,18 +85,16 @@ El endpoint valida en dos etapas:
 | **Resultado** | ✅ OK |
 
 ### Flujo de ejecución
-Test runner (unittest)
-│
-▼
-setUpClass() → define email_sin_otp y codigo_cualquiera
-│
-├─► test_caso3 → POST /api/otp/verify {email: "..."}  ← sin code
-│       └─► assert status == 400
-│       └─► assert error == "missing_params"
-│
-└─► test_caso4 → POST /api/otp/verify {email: "sin-otp@...", code: "999999"}
-└─► assert status == 404
-└─► assert error == "not_found"
+```mermaid
+flowchart TD
+    A[Test runner - unittest] --> B[setUpClass\ndefine email_sin_otp\ny codigo_cualquiera]
+    B --> C[test_caso3\nPOST /api/otp/verify\nsolo email sin code]
+    B --> D[test_caso4\nPOST /api/otp/verify\nemail sin OTP + código 999999]
+    C --> C1[assert status == 400]
+    C1 --> C2[assert error == 'missing_params']
+    D --> D1[assert status == 404]
+    D1 --> D2[assert error == 'not_found']
+```
 
 <img width="1457" height="302" alt="image" src="https://github.com/user-attachments/assets/c2d8fcad-6a09-4425-9cc7-725eb1642ff0" />
 
