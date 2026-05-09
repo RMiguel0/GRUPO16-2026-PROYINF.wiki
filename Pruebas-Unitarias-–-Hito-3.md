@@ -4,7 +4,7 @@ Se diseñaron e implementaron **4 casos de prueba unitaria** usando Python y el
 framework `unittest`. La unidad bajo prueba es un **endpoint de la API REST** 
 del backend. Se eligieron dos endpoints operativos, con 2 casos cada uno.
 
-Los scripts se encuentran en la carpeta `backend/src/tests/` del repositorio.
+Los scripts y capturas de pantalla se encuentran en la carpeta `backend/src/tests/` del repositorio.
 
 ---
 
