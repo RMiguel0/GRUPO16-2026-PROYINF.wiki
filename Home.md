@@ -15,5 +15,6 @@ Los elementos a trabajar son los siguientes:
 * [Alphas Prioritarios (2026-1)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/Alphas-Prioritarios-(2026%E2%80%901))
 * [Análisis HU (2026-1)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/An%C3%A1lisis-HU-(2026%E2%80%901))
 * [ Diagrama de contexto y Modelo de Dominio (2026-1)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/Diagrama-de-Contexto-y-Modelo-de-Dominio-(2026%E2%80%901))
-* [Tablero](https://tablero-digital.dcc.uchile.cl/board/148)
-* [Pruebas Unitarias](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/Pruebas-Unitarias-%E2%80%93-Hito-3)
+* [Tablero (2026-1)](https://tablero-digital.dcc.uchile.cl/board/148)
+* [Pruebas Unitarias (2026-1)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/Pruebas-Unitarias-%E2%80%93-Hito-3)
+* [Concerns (2026-1)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/Concerns-(2026‐1))
