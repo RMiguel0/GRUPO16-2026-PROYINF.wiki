@@ -1,4 +1,4 @@
-## Concern 1: Acceso diferenciado entre simulación general y oferta personalizada (falta hacer los cambios que se mencionan en las respectivas HUs)
+## Concern 1: Acceso diferenciado entre simulación general y oferta personalizada
 
 La plataforma debe permitir que cualquier usuario, registrado o no, pueda realizar simulaciones generales de crédito. Sin embargo, las recomendaciones personalizadas estarán disponibles únicamente para usuarios registrados que cuenten con información financiera actualizada. Esto implica que el flujo de recomendación personalizada debe ser distinto al flujo de simulación tradicional, ya que requiere autenticación, validación de datos y uso de antecedentes financieros del solicitante.
 
