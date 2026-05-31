@@ -29,7 +29,7 @@ Este concern afecta el diseño del flujo de carga y validación de documentos. N
 El diseño debe considerar que los datos obtenidos mediante digitalización no siempre serán completamente confiables. Por ello, es necesario que exista una etapa de revisión donde el usuario pueda verificar la información extraída desde los documentos antes de que esta sea utilizada en la evaluación crediticia o en la solicitud del crédito.
 
 **Cambios necesarios:**
-En el planteamiento y desarrollo de la [HU 011](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/issues/11), específicamente en el tercer criterio de aceptación, se aborda la posibilidad de que existan datos incompletos o mal extraídos desde los documentos, incorporando la opción de corregirlos o reemplazarlos por el valor correspondiente.
+En el planteamiento y desarrollo de la [HU 011](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/issues/11), específicamente en el tercer criterio de aceptación, ya se aborda la posibilidad de que existan datos incompletos o mal extraídos desde los documentos, incorporando la opción de corregirlos o reemplazarlos por el valor correspondiente.
 
 **Trade-offs y riesgos:**
 Al permitir la modificación de datos extraídos, se pone en duda la fiabilidad de la información, ya que el usuario podría alterar manualmente datos relevantes para la evaluación. Sin embargo, en caso contrario, se reducen las posibilidades de corregir o completar información faltante en los documentos.
