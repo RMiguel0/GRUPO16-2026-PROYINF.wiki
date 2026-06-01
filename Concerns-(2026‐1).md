@@ -30,6 +30,7 @@ El diseño debe considerar que los datos obtenidos mediante digitalización no s
 
 **Cambios necesarios:**
 En el planteamiento y desarrollo de la [HU 011](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/issues/11), específicamente en el tercer criterio de aceptación, ya se aborda la posibilidad de que existan datos incompletos o mal extraídos desde los documentos, incorporando la opción de corregirlos o reemplazarlos por el valor correspondiente.
+Además, se creó una tabla llamada "documents" en base de datos, en la cual por cada usuario se crea un registro en la misma. Este consta de un ID_user como PK, el rut del usuario como FK (lo que facilita la obtención de documentos por usuario), y el resto de las columnas un BJSON en el que se registra toda la data con respecto al documento. Siendo esto el cambio en la arquitectura del proyecto con respecto a instancias anteriores.
 
 **Trade-offs y riesgos:**
 Al permitir la modificación de datos extraídos, se pone en duda la fiabilidad de la información, ya que el usuario podría alterar manualmente datos relevantes para la evaluación. Sin embargo, en caso contrario, se reducen las posibilidades de corregir o completar información faltante en los documentos.
