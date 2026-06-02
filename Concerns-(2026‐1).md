@@ -11,6 +11,8 @@ Como la recomendación requiere una serie de condiciones antes de poder ser entr
 **Cambios necesarios:**
 Las consideraciones sobre la información existente del usuario fueron tomadas en cuenta en el desarrollo de la [HU 007](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/issues/7). Sin embargo, es necesario realizar una corrección en el primer criterio de aceptación, con el fin de enfatizar que la recomendación personalizada corresponde a una funcionalidad distinta e independiente del simulador.
 
+Para el desarrollo de la funcionalidad se tuvo que implementar varios cambios en la arquitectura, la principal fue un microservicio con un modelo Random Forest entrenado para ser usado como auxiliar para la recomendación, además de la creación de la tabla `processed_documents` para el almacenado persistente de la información financiera del cliente.
+
 **Trade-offs y riesgos:**
 Al hacer independientes la simulación y la recomendación, se permite que usuarios no registrados puedan realizar simulaciones. Sin embargo, esto implica que, para acceder a la función de recomendación personalizada, el usuario debe realizar una serie de acciones previas, lo que puede generar fricción y una posible pérdida de interés.
 
@@ -50,7 +52,7 @@ Este concern impacta en la etapa final del flujo de solicitud de crédito, espec
 Como se debe implementar una alternativa entre ClaveÚnica y reconocimiento facial para la verificación de identidad, se debe analizar la factibilidad técnica de ambas opciones. La opción de ClaveÚnica implica contar con autorización para el uso de su API, lo cual puede quedar fuera del alcance del MVP. Por esta razón, el diseño se orienta hacia la alternativa de reconocimiento facial como mecanismo de verificación de identidad.
 
 **Cambios necesarios:**
-En el desarrollo de la [HU 006](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/issues/6), se planteó una solución coherente con el concern identificado. Solo se realiza una pequeña corrección como aclaración respecto del tercer criterio de aceptación, para mantener consistencia con el alcance del MVP y la solicitud del cliente. Dado esto, no sería necesario realizar correcciones adicionales antes del desarrollo de la [HU 010](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/issues/10).
+En el desarrollo de la [HU 006](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/issues/6), se planteó una solución coherente con el concern identificado, durante el desarrollo de dicha funcionalidad se implementó una capa con un serie de funcionalidades de comparación facial extraída de un repositorio open source y siendo integrada en el proyecto. Solo se realiza una pequeña corrección como aclaración respecto del tercer criterio de aceptación, para mantener consistencia con el alcance del MVP y la solicitud del cliente. Dado esto, no sería necesario realizar correcciones adicionales antes del desarrollo de la [HU 010](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/issues/10).
 
 **Trade-offs y riesgos:**
 Como el reconocimiento facial se realiza comparando la imagen del usuario con la foto del RUT, existe el riesgo de que la persona actualmente luzca muy diferente a la fotografía del documento y, por lo tanto, no pase correctamente la verificación.
