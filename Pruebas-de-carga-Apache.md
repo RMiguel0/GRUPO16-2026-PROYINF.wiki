@@ -123,43 +123,84 @@ Se eligió ejecutar la **Prueba 2** (`POST /api/applications`) por las siguiente
 
 ---
 
-### Gráfico de Response Time
+### Ejecuciones realizadas
 
-<img width="1096" height="562" alt="image" src="https://github.com/user-attachments/assets/3abb9989-b023-4aef-86b7-af587ce8afb5" />
-
-
-> **Figura 1.** Tiempo de respuesta (ms) del endpoint `POST /api/applications` bajo 100 usuarios concurrentes con ramp-up de 30 segundos.
+La prueba fue ejecutada **dos veces** de forma independiente, lo que permitió observar el comportamiento del servidor tanto en estado frío (*cold start*) como en estado caliente (*warm*), obteniendo así un análisis más completo y representativo.
 
 ---
 
-### Análisis de Resultados
+### Ejecución 1 — Servidor en frío (Cold Start)
+
+<img width="1096" height="562" alt="image" src="https://github.com/user-attachments/assets/4f82b731-c155-4e0c-8332-23abc4220f65" />
+
+> **Figura 1.** Tiempo de respuesta (ms) — primera ejecución. Servidor arrancando desde cero, 100 usuarios concurrentes, ramp-up 30 segundos.
 
 | Métrica | Valor |
 |---|---|
+| Condición del servidor | Frío (primera ejecución) |
 | Usuarios concurrentes | 100 |
-| Duración total de la prueba | ~30 segundos |
-| Tiempo de respuesta inicial (arranque) | 159 ms |
+| Duración total | ~30 segundos |
+| Tiempo de respuesta inicial | 159 ms |
 | Tiempo de respuesta estabilizado | ~11 ms |
 | Umbral definido | 1000 ms |
 | Requests que superaron el umbral | **0 de 100** |
 | Tasa de error | 0% |
 
-**Interpretación del gráfico:**
+**Interpretación:**
 
-- **16:36:10 — 159 ms:** Los primeros usuarios llegaron al servidor en frío. El tiempo más alto se explica por el arranque de Node.js: primera conexión establecida, compilación JIT y carga de módulos en memoria. Es un comportamiento esperado y no representa un problema real de rendimiento.
-
+- **16:36:10 — 159 ms:** Los primeros usuarios llegaron al servidor en frío. El tiempo más alto se explica por el arranque de Node.js: primera conexión establecida, compilación JIT y carga de módulos en memoria. Es un comportamiento esperado y normal en cualquier servidor Node.js recién iniciado.
 - **16:36:20 — ~11 ms:** El servidor ya estaba completamente caliente. El tiempo cayó drásticamente porque `POST /api/applications` ejecuta únicamente cálculos en memoria, sin ninguna consulta a la base de datos.
+- **16:36:30 — ~11 ms:** Tiempo estabilizado. Con los 100 usuarios activos al final del ramp-up, el servidor mantuvo un rendimiento constante.
 
-- **16:36:30 — ~11 ms:** El tiempo de respuesta se estabilizó. Incluso con los 100 usuarios concurrentes activos al final del ramp-up, el servidor mantuvo un rendimiento constante de ~11 ms por request.
+---
+
+### Ejecución 2 — Servidor caliente (Warm)
+
+<img width="1100" height="562" alt="image" src="https://github.com/user-attachments/assets/58a25912-b411-4ea2-a373-f8d537b87dc6" />
+
+
+> **Figura 2.** Tiempo de respuesta (ms) — segunda ejecución. Servidor ya inicializado, 100 usuarios concurrentes, ramp-up 30 segundos.
+
+| Métrica | Valor |
+|---|---|
+| Condición del servidor | Caliente (segunda ejecución) |
+| Usuarios concurrentes | 100 |
+| Duración total | ~25 segundos |
+| Tiempo de respuesta inicial | ~6 ms |
+| Tiempo de respuesta estabilizado | 6–7 ms |
+| Umbral definido | 1000 ms |
+| Requests que superaron el umbral | **0 de 100** |
+| Tasa de error | 0% |
+
+**Interpretación:**
+
+- **17:01:00 — ~6 ms:** El servidor arrancó directamente en estado óptimo, sin el spike inicial de la primera ejecución. Node.js ya tenía compilado el código JIT y todas las conexiones establecidas desde la ejecución anterior.
+- **17:01:10 — ~6 ms:** El tiempo se mantuvo completamente estable, demostrando que el endpoint no se degrada con la carga sostenida.
+- **17:01:20 — ~7 ms:** Leve incremento de 1 ms al final, dentro de la variación normal del sistema operativo y el event loop de Node.js. No representa degradación real.
+
+---
+
+### Comparativa entre ejecuciones
+
+| Métrica | Ejecución 1 (cold) | Ejecución 2 (warm) |
+|---|---|---|
+| Condición del servidor | Frío | Caliente |
+| Tiempo de respuesta inicial | 159 ms | ~6 ms |
+| Tiempo de respuesta estabilizado | ~11 ms | ~6–7 ms |
+| Requests sobre umbral (1000 ms) | 0 / 100 | 0 / 100 |
+| Tasa de error | 0% | 0% |
+| Rango total observado | 11–159 ms | 6–7 ms |
 
 ---
 
 ### Conclusión
 
-El resultado esperado **se alcanzó en el 100% de los casos**. El endpoint `POST /api/applications` respondió consistentemente muy por debajo del umbral de 1000 ms bajo una carga de 100 usuarios concurrentes.
+El resultado esperado **se alcanzó en el 100% de los casos en ambas ejecuciones**. El endpoint `POST /api/applications` respondió consistentemente muy por debajo del umbral de 1000 ms bajo una carga de 100 usuarios concurrentes, tanto en estado frío como en estado caliente.
 
 **¿Por qué se alcanzó el resultado esperado?**
 
-La razón principal es que este endpoint **no realiza ninguna operación de I/O**: no consulta la base de datos, no llama a servicios externos y no realiza operaciones de disco. Toda la lógica consiste en aritmética de punto flotante y la generación de un UUID con `crypto.randomUUID()`, operaciones que Node.js resuelve en microsegundos. Esto hace que el endpoint sea horizontalmente escalable de forma casi lineal, pudiendo atender miles de usuarios concurrentes sin degradación significativa del tiempo de respuesta.
+La razón principal es que este endpoint **no realiza ninguna operación de I/O**: no consulta la base de datos, no llama a servicios externos y no realiza operaciones de disco. Toda la lógica consiste en aritmética de punto flotante y la generación de un UUID con `crypto.randomUUID()`, operaciones que Node.js resuelve en microsegundos. Esto hace que el endpoint sea altamente escalable, pudiendo atender cientos de usuarios concurrentes sin degradación significativa del tiempo de respuesta.
+
+La diferencia entre ambas ejecuciones (159 ms vs 6 ms en el arranque) se explica exclusivamente por el fenómeno de *cold start*: la primera vez que Node.js atiende una solicitud tras iniciar, debe compilar el código con JIT y establecer las conexiones internas. A partir de la segunda ejecución, el servidor opera en su rendimiento real de estado estable.
 
 En contraste, se espera que la **Prueba 3** (`/api/profile/loan-recommendation`) presente mayor latencia dado que involucra una llamada inter-servicio al microservicio ML en FastAPI, donde el modelo debe procesar la solicitud antes de responder.
