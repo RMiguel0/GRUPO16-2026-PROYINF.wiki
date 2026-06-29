@@ -19,3 +19,4 @@ Los elementos a trabajar son los siguientes:
 * [Pruebas Unitarias (2026-1)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/Pruebas-Unitarias-%E2%80%93-Hito-3)
 * [Concerns (2026-1)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/Concerns-(2026‐1))
 * [Pruebas de carga (2026-1)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/Pruebas-de-carga-Apache)
+* [Avances en desarrollo (2026-1)](https://github.com/RMiguel0/GRUPO16-2026-PROYINF/wiki/Resumen-de-avances)
